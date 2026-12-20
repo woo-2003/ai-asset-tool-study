@@ -1,0 +1,63 @@
+{
+  "hosting": {
+    "public": "dist",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "trailingSlash": false,
+    "redirects": [
+      { "source": "/role/", "destination": "/role", "type": 301 },
+      { "source": "/analysis/", "destination": "/analysis", "type": 301 },
+      { "source": "/design/", "destination": "/design", "type": 301 },
+      { "source": "/method/", "destination": "/method", "type": 301 },
+      { "source": "/prototype/", "destination": "/prototype", "type": 301 }
+    ],
+    "rewrites": [
+      { "source": "/role", "destination": "/index.html" },
+      { "source": "/analysis", "destination": "/index.html" },
+      { "source": "/design", "destination": "/index.html" },
+      { "source": "/method", "destination": "/index.html" },
+      { "source": "/prototype", "destination": "/index.html" }
+    ],
+    "headers": [
+      {
+        "source": "/assets/**",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      },
+      {
+        "source": "/",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/index.html",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/404.html",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/role",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/analysis",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/design",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/method",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/prototype",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/data/**",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      }
+    ]
+  }
+}

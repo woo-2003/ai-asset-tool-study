@@ -1,0 +1,34 @@
+﻿file,kind,watermark,font
+12_power_curve.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+01_exclusion_flow.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+01_groups.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+01_behavior_bands.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+02_item_dist.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+03_gap_rank.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+04_ipa_mean.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+04_ipa_3pt.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+05_groups_H2.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+05_groups_H3.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+05_groups_H4.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+05_groups_H5.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+05_groups_H6.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+06_kano_bar.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+06_kano_coef.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+09_corr_heatmap.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+09_corr_pairs.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+09b_corr_outcomes.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+07_E1S_adopt_band.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+08_coef.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+09_priority.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+10_tf_T1.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+10_wordcloud_T1.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+10_tf_T2.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+10_wordcloud_T2.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+10_tf_T3.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+10_wordcloud_T3.png,survey,교육용 합성데이터 (실제 응답 아님),Malgun Gothic
+11_tfidf_P01.png,public,실제 공개 자료 · 확인일 2026-11-24,Malgun Gothic
+11_nexon_vs_others.png,public,실제 공개 자료 · 확인일 2026-11-24,Malgun Gothic
+11_network.png,public,실제 공개 자료 · 공고 8건 · 같은 문장에 함께 나온 횟수,Malgun Gothic
+11_article_period.png,public,실제 공개 자료 · 기사 20건 · 목록 확인 2026-11-24 · 본문 수집 2026-12-18,Malgun Gothic
+11_article_keyterms.png,public,실제 공개 자료 · 기사 20건 · 목록 확인 2026-11-24 · 본문 수집 2026-12-18,Malgun Gothic
+11_article_network.png,public,실제 공개 자료 · 기사 20건 · 목록 확인 2026-11-24 · 본문 수집 2026-12-18,Malgun Gothic

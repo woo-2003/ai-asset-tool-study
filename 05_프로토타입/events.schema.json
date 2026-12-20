@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "events.schema.json",
+  "title": "프로토타입 사용 이벤트",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event", "ts", "user_id", "team_id", "group", "session_id", "app_version", "asset_id"],
+      "properties": {
+        "event": { "const": "session_start" },
+        "ts": { "$ref": "#/$defs/ts" },
+        "user_id": { "$ref": "#/$defs/user_id" },
+        "team_id": { "$ref": "#/$defs/team_id" },
+        "group": { "$ref": "#/$defs/group" },
+        "session_id": { "$ref": "#/$defs/session_id" },
+        "app_version": { "$ref": "#/$defs/app_version" },
+        "asset_id": { "type": ["string", "null"] }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event", "ts", "user_id", "team_id", "group", "session_id", "app_version", "success", "latency_ms", "n_variants", "kind"],
+      "properties": {
+        "event": { "const": "asset_generate" },
+        "ts": { "$ref": "#/$defs/ts" },
+        "user_id": { "$ref": "#/$defs/user_id" },
+        "team_id": { "$ref": "#/$defs/team_id" },
+        "group": { "$ref": "#/$defs/group" },
+        "session_id": { "$ref": "#/$defs/session_id" },
+        "app_version": { "$ref": "#/$defs/app_version" },
+        "success": { "type": "boolean" },
+        "latency_ms": { "type": "number", "minimum": 0 },
+        "n_variants": { "type": "integer", "minimum": 0 },
+        "kind": { "const": "full" }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event", "ts", "user_id", "team_id", "group", "session_id", "app_version", "variant_index", "source"],
+      "properties": {
+        "event": { "const": "variant_select" },
+        "ts": { "$ref": "#/$defs/ts" },
+        "user_id": { "$ref": "#/$defs/user_id" },
+        "team_id": { "$ref": "#/$defs/team_id" },
+        "group": { "$ref": "#/$defs/group" },
+        "session_id": { "$ref": "#/$defs/session_id" },
+        "app_version": { "$ref": "#/$defs/app_version" },
+        "variant_index": { "type": "integer", "minimum": 0, "maximum": 2 },
+        "source": { "enum": ["full", "region"] }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event", "ts", "user_id", "team_id", "group", "session_id", "app_version", "success", "latency_ms", "mask_ratio"],
+      "properties": {
+        "event": { "const": "region_regenerate" },
+        "ts": { "$ref": "#/$defs/ts" },
+        "user_id": { "$ref": "#/$defs/user_id" },
+        "team_id": { "$ref": "#/$defs/team_id" },
+        "group": { "$ref": "#/$defs/group" },
+        "session_id": { "$ref": "#/$defs/session_id" },
+        "app_version": { "$ref": "#/$defs/app_version" },
+        "success": { "type": "boolean" },
+        "latency_ms": { "type": "number", "minimum": 0 },
+        "mask_ratio": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event", "ts", "user_id", "team_id", "group", "session_id", "app_version", "kind", "dx", "dy", "scale"],
+      "properties": {
+        "event": { "const": "canvas_transform" },
+        "ts": { "$ref": "#/$defs/ts" },
+        "user_id": { "$ref": "#/$defs/user_id" },
+        "team_id": { "$ref": "#/$defs/team_id" },
+        "group": { "$ref": "#/$defs/group" },
+        "session_id": { "$ref": "#/$defs/session_id" },
+        "app_version": { "$ref": "#/$defs/app_version" },
+        "kind": { "enum": ["move", "scale"] },
+        "dx": { "type": "number" },
+        "dy": { "type": "number" },
+        "scale": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event", "ts", "user_id", "team_id", "group", "session_id", "app_version", "depth"],
+      "properties": {
+        "event": { "enum": ["undo", "redo"] },
+        "ts": { "$ref": "#/$defs/ts" },
+        "user_id": { "$ref": "#/$defs/user_id" },
+        "team_id": { "$ref": "#/$defs/team_id" },
+        "group": { "$ref": "#/$defs/group" },
+        "session_id": { "$ref": "#/$defs/session_id" },
+        "app_version": { "$ref": "#/$defs/app_version" },
+        "depth": { "type": "integer", "minimum": 0 }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event", "ts", "user_id", "team_id", "group", "session_id", "app_version", "width", "height"],
+      "properties": {
+        "event": { "const": "asset_export" },
+        "ts": { "$ref": "#/$defs/ts" },
+        "user_id": { "$ref": "#/$defs/user_id" },
+        "team_id": { "$ref": "#/$defs/team_id" },
+        "group": { "$ref": "#/$defs/group" },
+        "session_id": { "$ref": "#/$defs/session_id" },
+        "app_version": { "$ref": "#/$defs/app_version" },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    }
+  ],
+  "$defs": {
+    "ts": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\.[0-9]{3}Z$" },
+    "user_id": { "type": "string", "pattern": "^u_[A-Za-z0-9]{8}$" },
+    "team_id": { "type": "string", "pattern": "^t_[A-Za-z0-9]+$" },
+    "group": { "enum": ["A", "B"] },
+    "session_id": { "type": "string", "pattern": "^s_[A-Za-z0-9]+$" },
+    "app_version": { "type": "string", "minLength": 1 }
+  }
+}
