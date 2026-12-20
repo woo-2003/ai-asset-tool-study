@@ -1,6 +1,6 @@
-# 결과를 버리지 않고 고쳐 쓰게 만드는 도구
+# AI 생성 이미지 부분 재생성: 설문 분석에서 웹 시제품까지
 
-> 게임 제작용 AI 생성 도구에서 마음에 안 드는 부분만 칠해 그 부분만 다시 만드는 웹 시제품과, 그 기능을 먼저 만들기로 한 데이터 분석
+> 게임 제작자가 AI로 만든 그림에서 마음에 안 드는 곳만 칠하면 그 부분만 다시 만들어 주는 웹 편집기 시제품입니다. 어떤 기능을 먼저 만들지 설문 데이터 분석으로 정하고, 만든 뒤 효과를 측정할 방법까지 설계했습니다. (인공지능 기말과제)
 
 [![site](https://img.shields.io/badge/site-live-1F6FEB?style=for-the-badge)](https://wy-ai-asset-study.web.app)
 [![prototype](https://img.shields.io/badge/prototype-try_it-1F6FEB?style=for-the-badge)](https://wy-ai-asset-study.web.app/prototype)
@@ -28,9 +28,22 @@
 
 ## 화면
 
-![부분 재생성 시제품 화면](06_웹페이지/public/data/screens/1280x720.png)
+![칠하기부터 적용까지](docs/screenshots/flow.gif)
 
-머리를 칠하고 이 부분만 다시 만들기를 누른 화면입니다. 오른쪽에 머리 색만 바뀐 결과 3개가 나오고, 고르기 전에 그림 위에서 미리 볼 수 있습니다.
+마법사의 머리를 칠하고, 이 부분만 다시 만들기를 누르고, 결과 하나를 미리 본 뒤 적용하는 과정입니다. 배포된 사이트에서 직접 조작하며 찍었습니다.
+
+### 핵심 흐름
+
+| ① 고칠 곳 칠하기 | ② 그 부분만 바뀐 결과 3개 | ③ 고른 결과 적용 |
+|:---:|:---:|:---:|
+| ![고칠 곳 칠하기](docs/screenshots/01-paint.jpg) | ![그 부분만 바뀐 결과 3개](docs/screenshots/02-results.jpg) | ![고른 결과 적용](docs/screenshots/03-applied.jpg) |
+| 칠하면 머리 색이라고 알아보고, 틀리면 메뉴에서 바꿉니다 | 칠한 곳 안의 머리만 바뀐 결과 3개가 나옵니다 | 적용하면 칠한 곳만 바뀌고 나머지 픽셀은 그대로입니다 |
+
+### 폰 화면과 첫 페이지
+
+<img src=docs/screenshots/04-mobile.jpg width=300 alt=폰화면>
+
+390px 너비에서도 같은 흐름을 쓸 수 있습니다. 긴 머리를 칠하자 머리 색이라고 알아본 화면입니다.
 
 ![포트폴리오 첫 페이지](06_웹페이지/public/og.png)
 
